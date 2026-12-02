@@ -2,64 +2,65 @@
 
 Clean Power BI dashboard project turning raw data into clear KPIs, trends, and visual reports.
 
-<img src="" width="800">
+![Retail Sales Dashboard](Screenshot%202026-11-16%20032948.png)
 
 ---
 
 ## 🎯 Project Objective
-Is project ka goal raw retail data (Sales, Customer, Product) ko saaf karke ek interactive dashboard banana hai, jisse business ko easily samajh aaye ki:
-- Sales kaisi chal rahi hai
-- Kaun se products aur customers sabse zyada kaam ke hain
-- Time ke saath trend kya hai
+The goal of this project is to clean raw retail data (Sales, Customer, Product) and build an interactive dashboard that helps a business easily understand:
+- How sales are performing
+- Which products and customers contribute the most
+- How sales trends change over time
 
 ---
 
-## 📁 Dataset Details
+## 📁 Files in this Repository
 | File | Description |
 |------|-------------|
-| `Sales (1).csv` | Sales transactions ka data |
-| `Customer (1).xlsx` | Customer ki details |
-| `Product (1).csv` | Product ki details |
+| `Sales (1).csv` | Sales transaction data |
+| `Customer (1).xlsx` | Customer details |
+| `Product (1).csv` | Product details |
 | `Retail Sales Dashboard.pbix` | Final Power BI dashboard file |
+| `Screenshot 2026-11-16 032948.png` | Dashboard preview image |
 
 ---
 
 ## 🛠️ Tools Used
-- **Power BI Desktop**: dashboard aur visuals
-- **Power Query**: data cleaning aur transformation
-- **DAX**: KPIs aur measures
-- **Excel / CSV**: raw data source
+- **Power BI Desktop**: dashboard design and visuals
+- **Power Query**: data cleaning and transformation
+- **DAX**: measures and KPIs
+- **Excel / CSV**: raw data sources
 
 ---
 
 ## 🔄 Project Steps
-1. Raw data (Sales, Customer, Product) import kiya
-2. Power Query mein data clean kiya (duplicates, null values, data types)
-3. Tables ke beech relationships banaye (data model)
-4. DAX se measures aur KPIs banaye
-5. Charts, slicers aur filters ke saath dashboard design kiya
+1. Imported the raw data (Sales, Customer, Product)
+2. Cleaned and transformed the data in Power Query
+3. Built relationships between tables (data model)
+4. Created measures and KPIs using DAX
+5. Designed the dashboard with charts, slicers, and filters
 
 ---
 
 ## 📈 Dashboard Features
-- Important **KPI cards** (Total Sales, Quantity, etc.)
-- **Trend charts**: month/year ke hisaab se sales
-- **Top products aur customers** ka analysis
-- **Slicers**: data ko filter karne ke liye
+- **KPI cards** showing the key numbers at a glance
+- **Trend charts** showing how sales change over time
+- **Top products and customers** analysis
+- **Slicers** to filter and explore the data
 
 ---
 
 ## 💡 Key Insights
-- [Yahan apna pehla insight likho, jaise: "Sabse zyada sales is month mein hui"]
-- [Doosra insight]
-- [Teesra insight]
+- Insight 1: *(write your first finding from the dashboard here)*
+- Insight 2: *(second finding)*
+- Insight 3: *(third finding)*
 
 ---
 
 ## 📂 How to Use
-1. Repository download ya clone karo
-2. `Retail Sales Dashboard.pbix` file ko **Power BI Desktop** mein kholo
-3. Dashboard ke filters aur slicers use karke data explore karo
+1. Download or clone this repository
+2. Open `Retail Sales Dashboard.pbix` in **Power BI Desktop**
+3. Use the slicers and filters to explore the data
 
 ---
 
